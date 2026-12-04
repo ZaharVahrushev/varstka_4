@@ -2,13 +2,24 @@
 
 html {
     font-size: 16px;
+    overflow-x: hidden;
 }
 
 * {
     margin: 0;
     padding: 0;
-
+    box-sizing: border-box;
     font-family: "Lato", sans-serif;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 5vh;
 }
 
 a {
@@ -19,22 +30,33 @@ li {
     list-style: none;
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+button {
+    cursor: pointer;
+}
 
 
 header {
     width: 100%;
-    height: 12vh;
+    min-height: 12vh;
     display: flex;
     justify-content: center;
+    align-items: center;
 }
 
 .header__container {
     width: 80%;
-    height: 100%;
+    min-height: 10vh;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 1.5vw;
 }
+
 .header__nav {
     width: 40%;
 }
@@ -43,15 +65,15 @@ header {
     width: 100%;
     display: flex;
     justify-content: space-between;
-    font-size: 16px;
+    gap: 1vw;
+    font-size: 1rem;
 }
 
 .header__nav ul li a {
     font-weight: 400;
-    font-size: 1.3rem;
+    font-size: 1.2rem;
     line-height: 150%;
     color: #1a3a27;
-
     transition: color 0.3s;
 }
 
@@ -64,51 +86,46 @@ header {
 }
 
 .header__reservation {
-    width: 35%;
+    width: 34%;
     display: flex;
     justify-content: space-between;
-    font-size: 16px;
+    align-items: center;
+    gap: 1vw;
+    font-size: 1rem;
 }
 
 .header__reservation a {
-    width: 12vw;
+    width: auto;
     display: flex;
     align-items: center;
-    justify-content: space-between;
-
+    gap: 0.6vw;
     font-weight: 700;
-    font-size: 1.2rem;
+    font-size: 1.15rem;
     line-height: 150%;
     text-align: right;
     color: #1a3a27;
-
+    white-space: nowrap;
     transition: color 0.3s;
 }
 
-.header__reservation a:hover {
-    color: #3b9254;
-}
-
+.header__reservation a:hover,
 .header__reservation a:active {
     color: #3b9254;
 }
 
 .header__reservation button {
     border: none;
-    border-radius: 10px;
-    padding: 16px 30px;
-    width: 191px;
-    height: 56px;
+    border-radius: 0.625rem;
+    width: 12vw;
+    min-width: 10.5rem;
+    height: 3.5rem;
     background: #3b9254;
-
     font-weight: 600;
-    font-size: 14px;
+    font-size: 0.875rem;
     line-height: 170%;
     letter-spacing: 0.05em;
     text-transform: uppercase;
     color: #fff;
-    cursor: pointer;
-
     transition: background 0.3s;
 }
 
@@ -121,27 +138,28 @@ header {
 }
 
 
-
-
 .slider {
     width: 100%;
-    height: 70vh;
+    min-height: 70vh;
     display: flex;
     justify-content: center;
 }
 
 .slider__container {
     width: 80%;
+    min-height: 70vh;
     background-image: url(./img/main-pic-bg.png);
     background-repeat: no-repeat;
     background-size: cover;
-    border-radius: 30px;
+    background-position: center;
+    border-radius: 1.875rem;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
+
 .slide__btnleft {
-    width: 78px;
+    width: 6vw;
     display: flex;
     justify-content: flex-end;
 }
@@ -151,18 +169,16 @@ header {
     justify-content: center;
     align-items: center;
     border: none;
-    border-radius: 10px;
-    padding: 16px 30px;
-    width: 56px;
-    height: 56px;
+    border-radius: 0.625rem;
+    width: 3.5rem;
+    height: 3.5rem;
     background: #eaf5ed;
-    cursor: pointer;
 }
 
 .slide__btnright {
-    width: 78px;
+    width: 6vw;
     display: flex;
-    justify-content: flex-start ;
+    justify-content: flex-start;
 }
 
 .slide__btnright button {
@@ -170,36 +186,34 @@ header {
     justify-content: center;
     align-items: center;
     border: none;
-    border-radius: 10px;
-    padding: 16px 30px;
-    width: 56px;
-    height: 56px;
+    border-radius: 0.625rem;
+    width: 3.5rem;
+    height: 3.5rem;
     background: #eaf5ed;
-    cursor: pointer;
 }
 
 .slide__inf {
-    width: 672px;
-    height: 366px;
+    width: 60%;
+    min-height: 45vh;
     display: flex;
     flex-direction: column;
     align-self: flex-end;
     align-items: center;
-    gap: 28px;
+    justify-content: center;
+    gap: 3vh;
 }
 
-.slide__inf div{
-    width: 672px;
-    height: 132px;
+.slide__inf div {
+    width: 100%;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-
+    gap: 1.5vh;
 }
 
 .slide__inf div h1 {
     font-weight: 600;
-    font-size: 56px;
+    font-size: 3.5rem;
     line-height: 110%;
     text-align: center;
     color: #fff;
@@ -207,7 +221,7 @@ header {
 
 .slide__inf div p {
     font-weight: 500;
-    font-size: 20px;
+    font-size: 1.25rem;
     line-height: 150%;
     text-align: center;
     color: #fff;
@@ -215,17 +229,16 @@ header {
 
 .slide__inf button {
     border: none;
-    border-radius: 10px;
-    padding: 20px 28px;
-    width: 288px;
-    height: 64px;
+    border-radius: 0.625rem;
+    width: 18rem;
+    height: 4rem;
     background: #3b9254;
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 10px;
+    gap: 0.6rem;
     font-weight: 600;
-    font-size: 14px;
+    font-size: 0.875rem;
     line-height: 170%;
     letter-spacing: 0.05em;
     text-transform: uppercase;
@@ -233,11 +246,9 @@ header {
 }
 
 
-
-
 .booking {
     width: 100%;
-    height: 24vh;
+    min-height: 24vh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -245,23 +256,24 @@ header {
 
 .booking__container {
     width: 80%;
-    height: 75%;
+    min-height: 22vh;
     display: flex;
     justify-content: center;
     align-items: center;
     background-image: url(./img/BookingForm.png);
-    border-radius: 10px;
+    border-radius: 0.625rem;
     background-repeat: no-repeat;
     background-size: cover;
+    background-position: center;
 }
 
 .booking__container__forelement {
     width: 95%;
-    height: 75%;
+    min-height: 16vh;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    
+    gap: 1.5vh;
 }
 
 .booking__h2 {
@@ -274,14 +286,18 @@ header {
 .booking__form {
     display: flex;
     justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 1.5vw;
 }
 
 .form__group {
-    width: 19vw;
-    height: 8vh;
+    width: 22%;
+    min-height: 8vh;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    gap: 0.8vh;
 }
 
 .form__label {
@@ -292,15 +308,15 @@ header {
 }
 
 .input__wrapper {
-    border-radius: 10px;
-    padding: 16px 15px;
-    width: 90%;
-    height: 3vh;
+    border-radius: 0.625rem;
+    width: 100%;
+    height: 3.5rem;
     background: #fff;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
 }
+
 .form__input {
     width: 78%;
     height: 100%;
@@ -309,6 +325,7 @@ header {
     background: transparent;
     font-size: 1rem;
     font-weight: 500;
+    color: #1a3a27;
 }
 
 .form__input::placeholder {
@@ -317,25 +334,19 @@ header {
     color: #1a3a27;
 }
 
-.form__input:focus {
-    
-}
-
 .input__icon {
-    width: 24px;
-    height: 24px;
+    width: 1.5rem;
+    height: 1.5rem;
 }
 
 .booking__btn {
     border: none;
-    border-radius: 10px;
-    /* padding: 16px 30px; */
-    width: 13vw;
-    height: 5.6vh;
-    align-self: flex-end;
+    border-radius: 0.625rem;
+    width: 18%;
+    height: 3.5rem;
     background: #232120;
     font-weight: 600;
-    font-size: 14px;
+    font-size: 0.875rem;
     line-height: 170%;
     letter-spacing: 0.05em;
     text-transform: uppercase;
@@ -343,158 +354,148 @@ header {
 }
 
 
-
 .besthouse {
     width: 100%;
-    height: 90vh;
+    min-height: 80vh;
     display: flex;
     justify-content: center;
     align-items: center;
 }
+
 .besthouse__container {
     width: 80%;
-    height: 90%;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    gap: 3vh;
 }
+
 .besthouse__top {
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    gap: 1.5vw;
 }
 
 .besthouse__top h2 {
     font-weight: 400;
-    font-size: 36px;
+    font-size: 2.25rem;
     line-height: 140%;
     color: #1a3a27;
 }
 
 .besthouse__btns {
     display: flex;
-    gap: 10px;
+    gap: 0.625rem;
 }
+
 .besthouse__btn1 {
     background: #c9dace;
     border: none;
-    border-radius: 10px;
-    padding: 16px 30px;
-    width: 56px;
-    height: 56px;
+    border-radius: 0.625rem;
+    width: 3.5rem;
+    height: 3.5rem;
     display: flex;
     justify-content: center;
     align-items: center;
 }
+
 .besthouse__btn2 {
     background: #3b9254;
     border: none;
-    border-radius: 10px;
-    padding: 16px 30px;
-    width: 56px;
-    height: 56px;
+    border-radius: 0.625rem;
+    width: 3.5rem;
+    height: 3.5rem;
     display: flex;
     justify-content: center;
     align-items: center;
 }
+
 .besthouse__img {
     display: flex;
     justify-content: space-between;
-    
+    align-items: stretch;
+    gap: 1.5%;
 }
-.besthouse__img__left {
-    width: 32.35%;
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    row-gap: 20px;
-}
+
+.besthouse__img__left,
 .besthouse__img__right {
-    width: 32.35%;
+    width: 32%;
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
-    row-gap: 20px
+    row-gap: 1.25rem;
 }
 
-
-@media (min-width: 1920px) {
-    .besthouse {
-        height: 65vh;
-    }
-
-    .besthouse__img__left  {
-        width: 24.35%;
-    }
-
-    .besthouse__img__right {
-        width: 24.35%;
-    }
+.besthouse__img__left img,
+.besthouse__img__right img {
+    width: 48%;
+    object-fit: cover;
+    border-radius: 0.625rem;
 }
 
-@media (width: 2560px) {
-    .besthouse {
-        height: 55vh;
-    }
-
-    .besthouse__img__left  {
-        width: 18.35%;
-    }
-
-    .besthouse__img__right {
-        width: 18.35%;
-    }
+.besthouse__img__left img:last-child,
+.besthouse__img__right img:last-child {
+    width: 100%;
 }
 
-
-
+.besthouse__img > img {
+    width: 33%;
+    object-fit: cover;
+    border-radius: 0.625rem;
+}
 
 
 .arenda {
     width: 100%;
-    height: 90vh;
+    min-height: 85vh;
     display: flex;
     justify-content: center;
     align-items: center;
 }
+
 .arenda__container {
     width: 80%;
-    height: 80%;
+    min-height: 80vh;
     background-image: url(./img/Rent.png);
-    border-radius: 10px;
+    border-radius: 0.625rem;
     background-repeat: no-repeat;
     background-size: cover;
+    background-position: center;
     display: flex;
     justify-content: center;
     align-items: center;
 }
+
 .arenda__container__section {
     width: 90%;
-    height: 85%;
+    min-height: 70vh;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    gap: 2.5vh;
 }
 
 .arenda__container__section h2 {
     font-weight: 400;
-    font-size: 2.4rem;
+    font-size: 2.25rem;
     line-height: 140%;
-    color: #1a3a27; 
-    height: 8%;
-
+    color: #1a3a27;
 }
 
 .arenda__slaider {
     width: 100%;
-    height: 65%;
+    height: 45vh;
     background-image: url(./img/arendaSlider.png);
-    border-radius: 10px;
+    border-radius: 0.625rem;
     background-repeat: no-repeat;
     background-size: cover;
+    background-position: center;
     display: flex;
     justify-content: center;
     align-items: center;
 }
+
 .arenda__slaider__btn {
     width: 95%;
     display: flex;
@@ -502,10 +503,9 @@ header {
 }
 
 .arenda__slaider__btn button {
-    border-radius: 10px;
-    padding: 16px 30px;
-    width: 56px;
-    height: 56px;
+    border-radius: 0.625rem;
+    width: 3.5rem;
+    height: 3.5rem;
     background: #eaf5ed;
     display: flex;
     justify-content: center;
@@ -515,40 +515,42 @@ header {
 
 .arenda__inf {
     width: 100%;
-    height: 17%;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 2vh;
 }
+
 .arenda__text {
-    height: 100%;
+    width: 75%;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    gap: 1.5vh;
 }
 
 .arenda__text p {
     font-weight: 400;
-    font-size: 1.2rem;
+    font-size: 1.15rem;
     line-height: 150%;
     color: #1a3a27;
 }
 
 .arenda__text div {
     display: flex;
-    column-gap: 10px;
+    flex-wrap: wrap;
+    gap: 0.625rem;
 }
 
 .arenda__text div p {
-    border-radius: 30px;
-    padding: 4px 14px;
-    width: 180px;
-    height: 32px;
+    border-radius: 1.875rem;
+    width: 13rem;
+    height: 2.4rem;
     background: #fff;
     display: flex;
     justify-content: center;
     align-items: center;
-
     font-weight: 500;
     font-size: 1rem;
     line-height: 160%;
@@ -557,14 +559,12 @@ header {
 
 .arenda__inf button {
     border: none;
-    border-radius: 10px;
-    padding: 16px 30px;
-    width: 154px;
-    height: 56px;
+    border-radius: 0.625rem;
+    width: 10rem;
+    height: 3.5rem;
     background: #3b9254;
-
     font-weight: 600;
-    font-size: 14px;
+    font-size: 0.875rem;
     line-height: 170%;
     letter-spacing: 0.05em;
     text-transform: uppercase;
@@ -572,11 +572,9 @@ header {
 }
 
 
-
-
 .services {
     width: 100%;
-    height: 75vh;
+    min-height: 65vh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -584,43 +582,42 @@ header {
 
 .services__container {
     width: 80%;
-    height: 88%;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    gap: 3vh;
 }
 
 .services__container h2 {
     font-weight: 400;
-    font-size: 2.25rem;;
+    font-size: 2.25rem;
     line-height: 140%;
     color: #1a3a27;
 }
 
 .services__inf {
-    height: 87%;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    gap: 3vh;
 }
 
 .services__inf__btns {
     display: flex;
-    gap: 10px;
+    flex-wrap: wrap;
+    gap: 0.625rem;
 }
 
 .services__inf__btn1 {
     border: none;
-    border-radius: 10px;
-    padding: 12px 30px;
-    width: 122px;
-    height: 48px;
+    border-radius: 0.625rem;
+    width: 7.5rem;
+    height: 3rem;
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 10px;
+    gap: 0.6rem;
     background: #eaf5ed;
-
     font-weight: 600;
     font-size: 0.8rem;
     line-height: 170%;
@@ -634,11 +631,10 @@ header {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 10px;
-    border-radius: 10px;
-    padding: 12px 30px;
-    width: 202px;
-    height: 48px;
+    gap: 0.6rem;
+    border-radius: 0.625rem;
+    width: 12.5rem;
+    height: 3rem;
     background: #2a7941;
     font-weight: 600;
     font-size: 0.8rem;
@@ -653,11 +649,10 @@ header {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 10px;
-    border-radius: 10px;
-    padding: 12px 30px;
-    width: 134px;
-    height: 48px;
+    gap: 0.6rem;
+    border-radius: 0.625rem;
+    width: 8.5rem;
+    height: 3rem;
     background: #eaf5ed;
     font-weight: 600;
     font-size: 0.8rem;
@@ -672,11 +667,10 @@ header {
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 10px;
-    border-radius: 10px;
-    padding: 12px 30px;
-    width: 138px;
-    height: 48px;
+    gap: 0.6rem;
+    border-radius: 0.625rem;
+    width: 8.5rem;
+    height: 3rem;
     background: #eaf5ed;
     font-weight: 600;
     font-size: 0.8rem;
@@ -688,24 +682,34 @@ header {
 
 .services__inf__cards {
     display: flex;
-    gap: 20px 40px;
+    justify-content: space-between;
+    gap: 2vh 2%;
     flex-wrap: wrap;
+}
+
+.services__inf__card {
+    width: 23.5%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2vh;
+}
+
+.services__inf__card img {
+    width: 100%;
+    border-radius: 0.625rem;
 }
 
 .services__inf__card p {
     font-weight: 400;
-    font-size: 1rem ;
+    font-size: 1rem;
     line-height: 150%;
     color: #1a3a27;
 }
 
 
-
-
-
 .offers {
     width: 100%;
-    height: 55vh;
+    min-height: 55vh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -713,22 +717,21 @@ header {
 
 .offers__container {
     width: 80%;
-    height: 60%;
     display: flex;
-    gap: 20px 20px;
+    gap: 2vh 1.5%;
     flex-wrap: wrap;
     justify-content: space-between;
 }
 
 .offers__container img {
-    width: 56px;
-    height: 56px;
+    width: 3.5rem;
+    height: 3.5rem;
 }
 
 .offers__section__card1 {
-    height: 200px;
+    min-height: 13.5rem;
     width: 40%;
-    border-radius: 10px;
+    border-radius: 0.625rem;
     background: #f6f6f6;
     display: flex;
     justify-content: center;
@@ -736,9 +739,9 @@ header {
 }
 
 .offers__section__card2 {
-    height: 200px;
-    width: 57%;
-    border-radius: 10px;
+    min-height: 13.5rem;
+    width: 58%;
+    border-radius: 0.625rem;
     background: #f6f6f6;
     display: flex;
     justify-content: center;
@@ -746,9 +749,9 @@ header {
 }
 
 .offers__section__card3 {
-    height: 200px;
-    width: 23%;
-    border-radius: 10px;
+    min-height: 13.5rem;
+    width: 23.5%;
+    border-radius: 0.625rem;
     background: #f6f6f6;
     display: flex;
     justify-content: center;
@@ -756,9 +759,9 @@ header {
 }
 
 .offers__section__card4 {
-    height: 200px;
+    min-height: 13.5rem;
     width: 49%;
-    border-radius: 10px;
+    border-radius: 0.625rem;
     background: #f6f6f6;
     display: flex;
     justify-content: center;
@@ -766,9 +769,9 @@ header {
 }
 
 .offers__section__card5 {
-    height: 200px;
-    width: 23%;
-    border-radius: 10px;
+    min-height: 13.5rem;
+    width: 23.5%;
+    border-radius: 0.625rem;
     background: #f6f6f6;
     display: flex;
     justify-content: center;
@@ -776,12 +779,12 @@ header {
 }
 
 .offers__card {
-    width: 80%;
-    height: 60%;
+    width: 84%;
+    min-height: 8.5rem;
     display: flex;
     flex-direction: column;
-    justify-content: space-between; 
-    
+    justify-content: space-between;
+    gap: 1.5vh;
 }
 
 .offers__card p {
@@ -792,12 +795,9 @@ header {
 }
 
 
-
-
-
 .Infrastructure {
     width: 100%;
-    height: 50vh;
+    min-height: 62vh;
     background-color: #eaf5ed;
     display: flex;
     justify-content: center;
@@ -806,98 +806,100 @@ header {
 
 .Infrastructure__container {
     width: 80%;
-    height: 80%;
+    min-height: 50vh;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    gap: 3vh;
 }
+
 .Infrastructure__top {
     width: 100%;
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    gap: 1.5vw;
 }
 
 .Infrastructure__top h2 {
     font-weight: 400;
-    font-size: 36px;
+    font-size: 2.25rem;
     line-height: 140%;
-    color: #1a3a27; 
+    color: #1a3a27;
 }
 
 .Infrastructure__btns {
     display: flex;
-    gap: 10px;
+    gap: 0.625rem;
 }
 
 .Infrastructure__bottom {
     width: 100%;
-    height: 68%;
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
-}
-
-.Infrastructure__bottom p {
-    font-weight: 400;
-    font-size: 1.25rem;
-    line-height: 140%;
-    color: #fff;
-    margin: 0 0 20px 20px;
+    gap: 2vh 1.5%;
 }
 
 .Infrastructure__bottom div {
     display: flex;
-    align-items: end;
-    
+    justify-content: center;
+    align-items: flex-end;
+    width: 23.5%;
+    min-height: 20rem;
+    border-radius: 0.625rem;
+    background-size: cover;
+    background-position: center;
+}
+
+.Infrastructure__bottom p {
+    width: 85%;
+    min-height: 3rem;
+    font-weight: 400;
+    font-size: 1.25rem;
+    line-height: 140%;
+    color: #fff;
 }
 
 .Infrastructure__card1 {
-    width: 280px;
-    height: 320px;
-    border-radius: 10px;
     background-image: url('./img/Infrastructure__card1.png');
 }
+
 .Infrastructure__card2 {
-    width: 280px;
-    height: 320px;
-    border-radius: 10px;
     background-image: url('./img/Infrastructure__card2.png');
 }
+
 .Infrastructure__card3 {
-    width: 280px;
-    height: 320px;
-    border-radius: 10px;
     background-image: url('./img/Infrastructure__card3.png');
 }
+
 .Infrastructure__card4 {
-    width: 280px;
-    height: 320px;
-    border-radius: 10px;
     background-image: url('./img/Infrastructure__card4.png');
 }
 
 
-
-
 .aboutUs {
     width: 100%;
-    height: 60vh;
+    min-height: 60vh;
     display: flex;
     justify-content: center;
     align-items: center;
 }
+
 .aboutUs__container {
     width: 80%;
-    height: 70%;
     display: flex;
     justify-content: space-between;
+    align-items: stretch;
+    gap: 2%;
 }
+
 .aboutUs__left {
     width: 49%;
-    height: 100%;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    gap: 2vh;
 }
 
 .aboutUs__left h2 {
@@ -916,10 +918,9 @@ header {
 
 .aboutUs__left button {
     border: none;
-    border-radius: 10px;
-    padding: 16px 30px;
-    width: 215px;
-    height: 56px;
+    border-radius: 0.625rem;
+    width: 13.5rem;
+    height: 3.5rem;
     background: #eaf5ed;
     font-weight: 600;
     font-size: 0.8rem;
@@ -931,9 +932,12 @@ header {
 
 .aboutUs__right {
     width: 49%;
+    min-height: 42vh;
+    border-radius: 0.625rem;
     background-image: url(./img/aboutUs.png);
     background-repeat: no-repeat;
-    background-size: 100% 100%;
+    background-size: cover;
+    background-position: center;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -949,10 +953,9 @@ header {
 
 .aboutUs__right button {
     border: none;
-    border-radius: 10px;
-    padding: 16px 30px;
-    width: 56px;
-    height: 56px;
+    border-radius: 0.625rem;
+    width: 3.5rem;
+    height: 3.5rem;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -960,39 +963,36 @@ header {
 }
 
 
-
 .advantages {
     width: 100%;
-    height: 65vh;
+    min-height: 65vh;
     display: flex;
     justify-content: center;
     align-items: center;
-
 }
 
 .advantages__container {
     width: 80%;
-    height: 85%;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
+    gap: 3vh;
 }
 
 .advantages__cards {
     width: 100%;
-    height: 80%;
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
-    row-gap: 20px;
-
+    row-gap: 1.25rem;
 }
+
 .advantages__card {
-    width: 48%;
-    height: 165px;
+    width: 49%;
+    min-height: 12rem;
     border: 1px solid #eee;
-    border-radius: 10px;
+    border-radius: 0.625rem;
     background: #f8f8f8;
     display: flex;
     justify-content: center;
@@ -1001,30 +1001,30 @@ header {
 
 .advantages__card div {
     width: 90%;
-    height: 60%;
+    min-height: 7.5rem;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    gap: 1.2vh;
 }
 
 .advantages__card div img {
-    width: 24px;
-    height: 24px;
+    width: 1.5rem;
+    height: 1.5rem;
 }
 
 .advantages__card div p {
     font-weight: 400;
-    font-size: 18px;
+    font-size: 1.125rem;
     line-height: 150%;
     color: #1a3a27;
 }
 
 .advantages__container button {
     border: none;
-    border-radius: 10px;
-    padding: 20px 30px;
-    width: 248px;
-    height: 64px;
+    border-radius: 0.625rem;
+    width: 15.5rem;
+    height: 4rem;
     background: #eaf5ed;
     font-weight: 600;
     font-size: 0.8rem;
@@ -1035,20 +1035,22 @@ header {
 }
 
 
-
 .reservation {
     width: 100%;
-    height: 30vh;
+    min-height: 28vh;
     display: flex;
     justify-content: center;
     align-items: center;
 }
+
 .reservation__container {
     width: 80%;
-    height: 75%;
-    background-image: url('./img/reservationbg.png'); 
+    min-height: 25vh;
+    border-radius: 0.625rem;
+    background-image: url('./img/reservationbg.png');
     background-repeat: no-repeat;
-    background-size: 100% 100%;
+    background-size: cover;
+    background-position: center;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -1056,15 +1058,17 @@ header {
 
 .reservation__container div {
     width: 90%;
-    height: 65%;
+    min-height: 16vh;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 2vh;
 }
 
 .reservation__container div p {
     font-weight: 400;
-    font-size: 1.8rem;
+    font-size: 1.75rem;
     line-height: 140%;
     text-align: center;
     color: #fff;
@@ -1072,10 +1076,9 @@ header {
 
 .reservation__container div button {
     border: none;
-    border-radius: 10px;
-    padding: 20px 30px;
-    width: 191px;
-    height: 64px;
+    border-radius: 0.625rem;
+    width: 12rem;
+    height: 4rem;
     background: #eaf5ed;
     font-weight: 600;
     font-size: 0.8rem;
@@ -1086,12 +1089,9 @@ header {
 }
 
 
-
-
-
 .housebooking {
     width: 100%;
-    height: 40vh;
+    min-height: 40vh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -1099,62 +1099,73 @@ header {
 
 .housebooking__container {
     width: 80%;
-    height: 80%;
+    min-height: 36vh;
+    border-radius: 0.625rem;
     background-image: url(./img/housebooking.png);
     background-repeat: no-repeat;
-    background-size: 100% 100%;
+    background-size: cover;
+    background-position: center;
     display: flex;
+    justify-content: center;
     align-items: center;
 }
+
 .housebooking__container__section {
-    width: 60%;
-    height: 70%;
-    margin-left: 60px;
+    width: 90%;
+    min-height: 26vh;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    gap: 2vh;
 }
 
 .housebooking__container__section h3 {
     font-weight: 400;
-    font-size: 28px;
+    font-size: 1.75rem;
     line-height: 140%;
     color: #1a3a27;
 }
 
 .housebooking__input {
+    width: 66%;
     display: flex;
-    gap: 10px;
+    flex-wrap: wrap;
+    gap: 0.625rem;
 }
 
 .housebooking__input input {
     border: 1px solid #eee;
-    border-radius: 10px;
-    padding: 14px 15px;
-    width: 327px;
-    height: 55px;
-
+    border-radius: 0.625rem;
+    width: 48%;
+    height: 3.4rem;
+    background: #fff;
+    text-indent: 1rem;
     font-weight: 400;
-    font-size: 18px;
+    font-size: 1.125rem;
     line-height: 150%;
+    color: #1a3a27;
+}
+
+.housebooking__input input::placeholder {
     color: #949895;
 }
 
 .housebooking__btn {
+    width: 66%;
     display: flex;
-    gap: 15px;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
 }
 
 .housebooking__btn button {
     border: none;
-    border-radius: 10px;
-    padding: 16px 30px;
-    width: 325px;
-    height: 56px;
+    border-radius: 0.625rem;
+    width: 48%;
+    height: 3.5rem;
     background: #3b9254;
-
     font-weight: 600;
-    font-size: 14px;
+    font-size: 0.875rem;
     line-height: 170%;
     letter-spacing: 0.05em;
     text-transform: uppercase;
@@ -1162,19 +1173,18 @@ header {
 }
 
 .housebooking__btn p {
+    width: 48%;
     font-weight: 400;
     font-style: italic;
-    font-size: 15px;
+    font-size: 0.9rem;
     line-height: 150%;
     color: #948d82;
 }
 
 
-
-
 .reviews {
     width: 100%;
-    height: 60vh;
+    min-height: 68vh;
     background: #eaf5ed;
     display: flex;
     justify-content: center;
@@ -1183,20 +1193,24 @@ header {
 
 .reviews__container {
     width: 80%;
-    height: 85%;
+    min-height: 56vh;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    gap: 3vh;
 }
+
 .reviews__top {
     width: 100%;
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    gap: 1.5vw;
 }
 
-.reviews__top{
+.reviews__top h3 {
     font-weight: 400;
-    font-size: 36px;
+    font-size: 2.25rem;
     line-height: 140%;
     color: #1a3a27;
 }
@@ -1204,59 +1218,67 @@ header {
 .reviews__bottom {
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2vh 2%;
 }
+
 .reviews__card__container {
-    border-radius: 10px;
-    width: 580px;
-    height: 430px;
+    border-radius: 0.625rem;
+    width: 49%;
+    min-height: 27rem;
     background: #fff;
     display: flex;
     justify-content: center;
     align-items: center;
 }
+
 .reviews__card {
-    width: 519px;
-    height: 360px;
+    width: 88%;
+    min-height: 22rem;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    gap: 2vh;
 }
+
 .reviews__card__top {
     display: flex;
-    gap: 20px;
+    align-items: center;
+    gap: 1.25rem;
 }
 
 .reviews__card__top div {
-    height: 60px;
+    min-height: 3.75rem;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
 }
+
 .reviews__data {
     font-weight: 400;
-    font-size: 14px;
+    font-size: 0.875rem;
     line-height: 150%;
     color: #515753;
 }
+
 .reviews__name {
     font-weight: 400;
-    font-size: 20px;
+    font-size: 1.25rem;
     line-height: 140%;
     color: #1a3a27;
 }
 
 .reviews__text {
     font-weight: 400;
-    font-size: 18px;
+    font-size: 1.125rem;
     line-height: 150%;
     color: #515753;
 }
 
 
-
 footer {
     width: 100%;
-    height: 60vh;
+    min-height: 50vh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -1264,42 +1286,54 @@ footer {
 
 .footer__container {
     width: 80%;
-    height: 90%;
+    min-height: 42vh;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    gap: 4vh;
 }
+
 .footer__top {
     width: 100%;
-    height: 70%;
+    min-height: 30vh;
     display: flex;
     justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 3vh 2vw;
     border-bottom: 1px solid #949895;
 }
 
+.footer__top > img {
+    width: 13.25rem;
+    height: auto;
+    align-self: flex-start;
+}
+
 .footer__map {
-    height: 263px;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: flex-start;
+    gap: 2vh;
 }
 
 .footer__map ul {
-    height: 80%;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: flex-start;
+    gap: 1vh;
 }
+
 .footer__map ul li a {
     font-weight: 400;
-    font-size: 18px;
+    font-size: 1.125rem;
     line-height: 150%;
     color: #515753;
 }
 
 .footer__h4 {
     font-weight: 700;
-    font-size: 15px;
+    font-size: 0.95rem;
     line-height: 150%;
     letter-spacing: 0.05em;
     text-transform: uppercase;
@@ -1307,73 +1341,503 @@ footer {
 }
 
 .footer__admin {
-    height: 327px;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: flex-start;
+    gap: 2vh;
 }
+
 .footer__admin__ul {
-    height: 80%;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: flex-start;
+    gap: 1.8vh;
 }
+
 .footer__admin__ul2 {
-    height: 30%;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: flex-start;
+    gap: 0.4vh;
 }
+
 .footer__admin__li1 {
     display: flex;
-    gap: 10px;
+    align-items: center;
+    gap: 0.625rem;
 }
 
 .footer__admin__li1 p {
     font-weight: 600;
-    font-size: 18px;
+    font-size: 1.125rem;
     line-height: 150%;
     color: #1a3a27;
 }
 
 .footer__admin__li2 p {
     font-weight: 400;
-    font-size: 18px;
+    font-size: 1.125rem;
     line-height: 150%;
     color: #515753;
 }
+
 .footer_social {
-    height: 306px;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: flex-start;
+    gap: 2vh;
 }
 
-.footer_social ul{
-    height: 80%;
+.footer_social ul {
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: flex-start;
+    gap: 1vh;
 }
 
 .footer_social ul li a {
     font-weight: 400;
-    font-size: 18px;
+    font-size: 1.125rem;
     line-height: 150%;
     color: #1a3a27;
     display: flex;
-    gap: 10px;
+    align-items: center;
+    gap: 0.625rem;
+}
+
+.footer_social ul li p {
+    font-weight: 400;
+    font-size: 0.9rem;
+    line-height: 140%;
+    color: #949895;
 }
 
 .footer__bottom {
     width: 100%;
+    min-height: 7vh;
     display: flex;
     justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 1.5vh;
 }
 
-.footer__bottom p{
+.footer__bottom p {
     font-weight: 400;
-    font-size: 18px;
+    font-size: 1.05rem;
     line-height: 150%;
     color: #515753;
+}
+
+
+@media (min-width: 1920px) {
+    .besthouse {
+        min-height: 65vh;
+    }
+
+    .besthouse__img__left,
+    .besthouse__img__right {
+        width: 28%;
+    }
+
+    .besthouse__img > img {
+        width: 40%;
+    }
+}
+
+@media (min-width: 2560px) {
+    html {
+        font-size: 18px;
+    }
+
+    .besthouse {
+        min-height: 55vh;
+    }
+
+    .besthouse__img__left,
+    .besthouse__img__right {
+        width: 24%;
+    }
+
+    .besthouse__img > img {
+        width: 48%;
+    }
+}
+
+@media (max-width: 1280px) {
+    .header__container,
+    .slider__container,
+    .booking__container,
+    .besthouse__container,
+    .arenda__container,
+    .services__container,
+    .offers__container,
+    .Infrastructure__container,
+    .aboutUs__container,
+    .advantages__container,
+    .reservation__container,
+    .housebooking__container,
+    .reviews__container,
+    .footer__container {
+        width: 90%;
+    }
+
+    .header__nav {
+        width: 44%;
+    }
+
+    .header__nav ul li a {
+        font-size: 1.05rem;
+    }
+
+    .header__reservation {
+        width: 35%;
+    }
+
+    .header__reservation a {
+        font-size: 1rem;
+    }
+
+    .housebooking__input,
+    .housebooking__btn {
+        width: 85%;
+    }
+}
+
+@media (max-width: 992px) {
+    header {
+        min-height: 16vh;
+    }
+
+    .header__container {
+        flex-wrap: wrap;
+        gap: 1.5vh;
+    }
+
+    .header__nav {
+        order: 3;
+        width: 100%;
+    }
+
+    .header__nav ul {
+        justify-content: space-between;
+    }
+
+    .header__reservation {
+        width: auto;
+        gap: 2vw;
+    }
+
+    .slide__inf {
+        width: 74%;
+    }
+
+    .slide__inf div h1 {
+        font-size: 2.6rem;
+    }
+
+    .slide__inf div p {
+        font-size: 1.1rem;
+    }
+
+    .booking__container {
+        min-height: 30vh;
+    }
+
+    .booking__container__forelement {
+        min-height: 24vh;
+    }
+
+    .form__group {
+        width: 48%;
+    }
+
+    .booking__btn {
+        width: 48%;
+    }
+
+    .besthouse__img {
+        flex-wrap: wrap;
+        gap: 2vh;
+    }
+
+    .besthouse__img__left,
+    .besthouse__img__right {
+        width: 100%;
+    }
+
+    .besthouse__img > img {
+        width: 100%;
+    }
+
+    .arenda__text {
+        width: 100%;
+    }
+
+    .services__inf__card {
+        width: 48%;
+    }
+
+    .offers__section__card1,
+    .offers__section__card2,
+    .offers__section__card3,
+    .offers__section__card4 {
+        width: 48.5%;
+    }
+
+    .offers__section__card5 {
+        width: 100%;
+    }
+
+    .Infrastructure {
+        min-height: 95vh;
+    }
+
+    .Infrastructure__container {
+        min-height: 85vh;
+    }
+
+    .Infrastructure__bottom div {
+        width: 48.5%;
+    }
+
+    .aboutUs__container {
+        flex-direction: column;
+        gap: 3vh;
+    }
+
+    .aboutUs__left,
+    .aboutUs__right {
+        width: 100%;
+    }
+
+    .housebooking__input,
+    .housebooking__btn {
+        width: 100%;
+    }
+
+    .reviews {
+        min-height: 110vh;
+    }
+
+    .reviews__container {
+        min-height: 98vh;
+    }
+
+    .reviews__card__container {
+        width: 100%;
+    }
+
+    footer {
+        min-height: 65vh;
+    }
+
+    .footer__container {
+        min-height: 55vh;
+    }
+
+    .footer__top {
+        min-height: 44vh;
+    }
+}
+
+@media (max-width: 768px) {
+    .slide__inf div p br,
+    .arenda__text p br,
+    .offers__card p br,
+    .reservation__container div p br,
+    .housebooking__btn p br,
+    .footer__bottom p br {
+        display: none;
+    }
+
+    .slider__container {
+        min-height: 55vh;
+    }
+
+    .slide__btnleft,
+    .slide__btnright {
+        width: 12%;
+    }
+
+    .slide__inf {
+        width: 72%;
+        min-height: 38vh;
+    }
+
+    .slide__inf div h1 {
+        font-size: 2.1rem;
+    }
+
+    .arenda__slaider {
+        height: 32vh;
+    }
+
+    .advantages__card {
+        width: 100%;
+    }
+
+    .reservation__container {
+        min-height: 34vh;
+    }
+
+    .reservation__container div {
+        min-height: 26vh;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .reservation__container div p {
+        font-size: 1.4rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .header__container,
+    .slider__container,
+    .booking__container,
+    .besthouse__container,
+    .arenda__container,
+    .services__container,
+    .offers__container,
+    .Infrastructure__container,
+    .aboutUs__container,
+    .advantages__container,
+    .reservation__container,
+    .housebooking__container,
+    .reviews__container,
+    .footer__container {
+        width: 92%;
+    }
+
+    header {
+        min-height: 22vh;
+    }
+
+    .header__container {
+        justify-content: center;
+        gap: 1.5vh;
+    }
+
+    .header__nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1vh 4vw;
+    }
+
+    .header__nav ul li a {
+        font-size: 1rem;
+    }
+
+    .header__reservation {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .header__reservation a {
+        font-size: 0.95rem;
+    }
+
+    .header__reservation button {
+        width: 46%;
+        min-width: auto;
+        height: 2.8rem;
+        font-size: 0.75rem;
+    }
+
+    .slider__container {
+        min-height: 48vh;
+        border-radius: 1.25rem;
+    }
+
+    .slide__btnleft button,
+    .slide__btnright button,
+    .besthouse__btn1,
+    .besthouse__btn2,
+    .arenda__slaider__btn button,
+    .aboutUs__right button {
+        width: 2.6rem;
+        height: 2.6rem;
+    }
+
+    .slide__inf div h1 {
+        font-size: 1.75rem;
+    }
+
+    .slide__inf div p {
+        font-size: 0.95rem;
+    }
+
+    .slide__inf button {
+        width: 100%;
+        height: 3.2rem;
+        font-size: 0.75rem;
+    }
+
+    .booking__container {
+        min-height: 46vh;
+    }
+
+    .booking__container__forelement {
+        min-height: 40vh;
+    }
+
+    .form__group,
+    .booking__btn {
+        width: 100%;
+    }
+
+    .besthouse__top h2,
+    .arenda__container__section h2,
+    .services__container h2,
+    .Infrastructure__top h2,
+    .aboutUs__left h2,
+    .reviews__top h3 {
+        font-size: 1.65rem;
+    }
+
+    .arenda__text div p {
+        width: 100%;
+    }
+
+    .services__inf__card,
+    .offers__section__card1,
+    .offers__section__card2,
+    .offers__section__card3,
+    .offers__section__card4,
+    .offers__section__card5,
+    .Infrastructure__bottom div {
+        width: 100%;
+    }
+
+    .aboutUs__right {
+        min-height: 30vh;
+    }
+
+    .housebooking__container {
+        min-height: 44vh;
+    }
+
+    .housebooking__container__section {
+        min-height: 38vh;
+    }
+
+    .housebooking__input input,
+    .housebooking__btn button,
+    .housebooking__btn p {
+        width: 100%;
+    }
+
+    footer {
+        min-height: 95vh;
+    }
+
+    .footer__container {
+        min-height: 85vh;
+    }
+
+    .footer__top {
+        min-height: 75vh;
+        flex-direction: column;
+    }
 }
