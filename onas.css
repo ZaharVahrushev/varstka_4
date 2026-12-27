@@ -1,0 +1,226 @@
+.onas {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.onas__container {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3.5rem;
+}
+.onas__hero {
+  width: 100%;
+  min-height: 17.5rem;
+  background-image: url(./img/onasHero.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-radius: 0.625rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  padding-bottom: 2.5rem;
+}
+.onas__nav {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  font-weight: 400;
+  font-size: 0.9375rem;
+  line-height: 160%;
+}
+.onas__nav a {
+  color: #fff;
+}
+.onas__nav p {
+  color: #a9adaa;
+}
+.onas__hero h1 {
+  font-weight: 600;
+  font-size: 3rem;
+  line-height: 110%;
+  text-align: center;
+  color: #fff;
+}
+.onas__text {
+  width: 66%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.onas__text p {
+  font-weight: 400;
+  font-size: 1.125rem;
+  line-height: 150%;
+  color: #515753;
+}
+.onas__text h2 {
+  font-weight: 400;
+  font-size: 2.25rem;
+  line-height: 140%;
+  color: #1a3a27;
+}
+.onas__text a {
+  color: #2a7941;
+  text-decoration: underline;
+}
+.onas__media {
+  width: 100%;
+  padding: 1.25rem 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.onas__media > img {
+  width: 100%;
+  border-radius: 0.625rem;
+}
+.onas__media__video {
+  width: 48.7%;
+  align-self: center;
+}
+.onas__caption {
+  font-weight: 400;
+  font-style: italic;
+  font-size: 0.9rem;
+  line-height: 150%;
+  color: #949895;
+}
+.onas__slider {
+  width: 100%;
+  height: 25rem;
+  background-image: url(./img/PaginationLines.png), url(./img/onasSlider.png);
+  background-repeat: no-repeat;
+  background-size: auto, cover;
+  background-position: center bottom 1.25rem, center;
+  border-radius: 0.625rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.onas__slider__btn {
+  width: 95%;
+  display: flex;
+  justify-content: space-between;
+}
+.onas__slider__btn button {
+  border: none;
+  border-radius: 0.625rem;
+  width: 3.5rem;
+  height: 3.5rem;
+  background: #eaf5ed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.onas__video {
+  width: 100%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-radius: 0.625rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.onas__video1 {
+  height: 30rem;
+  background-image: url(./img/onasVideo1.png);
+}
+.onas__video2 {
+  height: 26.25rem;
+  background-image: url(./img/onasVideo2.png);
+}
+.onas__video button {
+  border: none;
+  background: transparent;
+  padding: 0;
+}
+.aboutUs__right {
+  background-image: url(./img/aboutUs2.png);
+}
+
+footer {
+  background: #f8f8f8;
+}
+
+@media (max-width: 1280px) {
+  .onas__container {
+    width: 88%;
+  }
+}
+
+@media (max-width: 992px) {
+  .onas__text {
+    width: 82%;
+  }
+}
+
+@media (max-width: 768px) {
+  .onas__text {
+    width: 100%;
+  }
+  .onas__media__video {
+    width: 60%;
+  }
+}
+
+@media (max-width: 576px) {
+  .onas__container {
+    width: 88%;
+    gap: 2.5rem;
+  }
+  .onas__hero {
+    min-height: 12.5rem;
+    gap: 1.5rem;
+    padding-bottom: 1rem;
+  }
+  .onas__nav {
+    gap: 0.5rem;
+    font-size: 0.875rem;
+  }
+  .onas__hero h1 {
+    font-size: 2.25rem;
+  }
+  .onas__text {
+    gap: 1.5rem;
+  }
+  .onas__text p {
+    font-size: 1rem;
+  }
+  .onas__text h2 {
+    font-size: 1.65rem;
+  }
+  .onas__media {
+    padding: 1rem 0 0.75rem;
+  }
+  .onas__media > img {
+    height: 12.5rem;
+    object-fit: cover;
+  }
+  .onas__media__video {
+    width: 100%;
+  }
+  .onas__slider {
+    height: 12.5rem;
+  }
+  .onas__slider__btn {
+    display: none;
+  }
+  .onas__video1 {
+    height: 25rem;
+  }
+  .onas__video2 {
+    height: 12.5rem;
+  }
+  .onas__caption {
+    font-size: 0.8rem;
+  }
+  .aboutUs__right {
+    min-height: 12.5rem;
+  }
+}

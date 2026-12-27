@@ -137,6 +137,10 @@ header {
     background: #2a7941;
 }
 
+.burger__btn {
+    display: none;
+}
+
 
 .slider {
     width: 100%;
@@ -148,10 +152,10 @@ header {
 .slider__container {
     width: 80%;
     min-height: 70vh;
-    background-image: url(./img/main-pic-bg.png);
+    background-image: url(./img/PaginationLines.png), url(./img/main-pic-bg.png);
     background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
+    background-size: auto, cover;
+    background-position: center bottom 1.25rem, center;
     border-radius: 1.875rem;
     display: flex;
     justify-content: space-between;
@@ -436,7 +440,7 @@ header {
 }
 
 .besthouse__img__left img:last-child,
-.besthouse__img__right img:last-child {
+.besthouse__img__right img:first-child {
     width: 100%;
 }
 
@@ -487,11 +491,11 @@ header {
 .arenda__slaider {
     width: 100%;
     height: 45vh;
-    background-image: url(./img/arendaSlider.png);
+    background-image: url(./img/PaginationLines.png), url(./img/arendaSlider.png);
     border-radius: 0.625rem;
     background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
+    background-size: auto, cover;
+    background-position: center bottom 1.25rem, center;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -689,7 +693,7 @@ header {
 }
 
 .services__inf__card {
-    width: 23.5%;
+    width: 32%;
     display: flex;
     flex-direction: column;
     gap: 1.5vh;
@@ -800,6 +804,10 @@ header {
     width: 100%;
     min-height: 66vh;
     background-color: #eaf5ed;
+    background-image: url(./img/Infrastructure.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -935,10 +943,10 @@ header {
     width: 49%;
     min-height: 42vh;
     border-radius: 0.625rem;
-    background-image: url(./img/aboutUs.png);
+    background-image: url(./img/PaginationLines.png), url(./img/aboutUs.png);
     background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
+    background-size: auto, cover;
+    background-position: center bottom 1.25rem, center;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -1760,9 +1768,32 @@ footer {
         gap: 3vw;
     }
 
+    .header__container > a img {
+        width: 9rem;
+    }
+
     .header__nav,
     .header__reservation {
         display: none;
+    }
+
+    .burger__btn {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 0.25rem;
+        border: none;
+        border-radius: 0.625rem;
+        width: 3rem;
+        height: 3rem;
+        background: #3b9254;
+    }
+
+    .burger__btn span {
+        width: 1.25rem;
+        height: 0.125rem;
+        background: #fff;
     }
 
     .slider {
@@ -1910,25 +1941,30 @@ footer {
     }
 
     .services__inf__btns {
-        flex-direction: row;
-        flex-wrap: wrap;
-        gap: 0.625rem;
+        display: block;
     }
 
-    .services__inf__btn1 {
-        width: 6.5rem;
-        justify-content: center;
+    .services__inf__btn1,
+    .services__inf__btn3,
+    .services__inf__btn4 {
+        display: none;
     }
 
     .services__inf__btn2 {
-        width: 11.5rem;
-        justify-content: center;
+        width: 100%;
+        justify-content: flex-start;
+        padding: 0 2rem;
+        background: #3b9254;
+        background-image: url(./img/arrow-down.png);
+        background-repeat: no-repeat;
+        background-position: right 2rem center;
+        background-size: 1.5rem 1.5rem;
+        font-size: 0.875rem;
+        color: #fff;
     }
 
-    .services__inf__btn3,
-    .services__inf__btn4 {
-        width: 7.5rem;
-        justify-content: center;
+    .services__inf__btn2 img {
+        display: none;
     }
 
     .services__inf__cards {
@@ -2032,18 +2068,23 @@ footer {
     }
 
     .reservation {
-        min-height: 18rem;
+        min-height: auto;
     }
 
     .reservation__container {
-        min-height: 18rem;
+        min-height: auto;
         border-radius: 1.25rem;
+        padding: 1.25rem;
     }
 
     .reservation__container div {
-        width: 82%;
-        min-height: 14rem;
-        gap: 2vh;
+        width: 100%;
+        min-height: auto;
+        gap: 1.75rem;
+    }
+
+    .reservation__container div img {
+        width: 100%;
     }
 
     .reservation__container div p {
@@ -2052,6 +2093,7 @@ footer {
 
     .reservation__container div button {
         width: 100%;
+        height: 3rem;
     }
 
     .housebooking {

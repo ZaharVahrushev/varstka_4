@@ -1,0 +1,232 @@
+.kontakty {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.kontakty__container {
+  width: 80%;
+  padding-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+.kontakty__nav {
+  display: flex;
+  gap: 10px;
+}
+.kontakty__nav p {
+  color: #a9adaa;
+}
+.kontakty__nav__glav {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 160%;
+  color: #425649;
+}
+.kontakty__nav__kontakty {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 160%;
+  color: #a9adaa;
+}
+.kontakty__container h2 {
+  font-weight: 400;
+  font-size: 2.25rem;
+  line-height: 140%;
+  color: #1a3a27;
+}
+.kontakty__info {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+}
+.kontakty__card {
+  width: 32%;
+  border-radius: 0.625rem;
+  background-image: url(./img/reservationbg.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  padding: 1.875rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+.kontakty__card > img {
+  width: 100%;
+  border-radius: 0.625rem;
+}
+.kontakty__phone {
+  font-weight: 500;
+  font-size: 1.875rem;
+  line-height: 140%;
+  color: #fff;
+}
+.kontakty__address {
+  font-weight: 400;
+  font-size: 1.125rem;
+  line-height: 150%;
+  color: #fff;
+}
+.kontakty__mail {
+  font-weight: 400;
+  font-size: 1.125rem;
+  line-height: 150%;
+  color: #fff;
+}
+.kontakty__social {
+  display: flex;
+  gap: 0.625rem;
+}
+.kontakty__social a {
+  border-radius: 0.625rem;
+  width: 3rem;
+  height: 3rem;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.kontakty__social img {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+.kontakty__note {
+  font-weight: 400;
+  font-style: italic;
+  font-size: 0.875rem;
+  line-height: 150%;
+  color: #fff;
+}
+.kontakty__map {
+  width: 66%;
+}
+.kontakty__map img {
+  width: 100%;
+  border-radius: 0.625rem;
+}
+
+.route {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.route__container {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 3.5vh;
+}
+.route__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2vw;
+}
+.route__top h2 {
+  font-weight: 400;
+  font-size: 2.25rem;
+  line-height: 140%;
+  color: #1a3a27;
+}
+.route__cards {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2vh 2%;
+}
+.route__card {
+  width: 23.5%;
+}
+.route__card img {
+  width: 100%;
+  border-radius: 0.625rem;
+}
+
+.aboutUs__right {
+  background-image: url(./img/aboutUs2.png);
+}
+
+footer {
+  background: #f8f8f8;
+}
+
+@media (max-width: 1280px) {
+  .kontakty__container,
+  .route__container {
+    width: 88%;
+  }
+}
+
+@media (max-width: 992px) {
+  .kontakty__info {
+    flex-direction: column;
+    gap: 2.5vh;
+  }
+  .kontakty__card {
+    width: 100%;
+  }
+  .kontakty__map {
+    width: 100%;
+  }
+  .route__card {
+    width: 48%;
+  }
+}
+
+@media (max-width: 576px) {
+  .kontakty__container {
+    width: 88%;
+    padding-top: 1rem;
+    gap: 1.5rem;
+  }
+  .kontakty__container h2 {
+    font-size: 1.65rem;
+  }
+  .kontakty__card {
+    border-radius: 1.25rem;
+    padding: 1.25rem;
+  }
+  .kontakty__phone {
+    font-size: 1.5rem;
+  }
+  .kontakty__address,
+  .kontakty__mail {
+    font-size: 1rem;
+  }
+  .kontakty__address br {
+    display: none;
+  }
+  .kontakty__note {
+    font-size: 0.8rem;
+  }
+  .kontakty__map img {
+    height: 19.75rem;
+    object-fit: cover;
+  }
+  .route__container {
+    width: 88%;
+    gap: 2.5vh;
+  }
+  .route__top h2 {
+    font-size: 1.65rem;
+  }
+  .route__cards {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 4vw;
+  }
+  .route__card {
+    width: 96.5%;
+    flex: 0 0 auto;
+  }
+  .route__card img {
+    height: 12.5rem;
+    object-fit: cover;
+  }
+  .aboutUs__right {
+    min-height: 12.5rem;
+  }
+}

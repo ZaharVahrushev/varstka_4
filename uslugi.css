@@ -1,0 +1,197 @@
+.uslugi {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.uslugi__container {
+  width: 80%;
+  padding-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+.uslugi__nav {
+  display: flex;
+  gap: 10px;
+}
+.uslugi__nav p {
+  color: #a9adaa;
+}
+.uslugi__nav__glav {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 160%;
+  color: #425649;
+}
+.uslugi__nav__uslugi {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 160%;
+  color: #a9adaa;
+}
+.uslugi__container h2 {
+  font-weight: 400;
+  font-size: 2.25rem;
+  line-height: 140%;
+  color: #1a3a27;
+}
+.services__inf__btn1 {
+  background: #3b9254;
+  color: #fff;
+}
+.services__inf__btn2 {
+  background: #eaf5ed;
+  color: #2a7941;
+}
+.uslugi__cards {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 3rem 2%;
+}
+.uslugi__card {
+  width: 32%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+.uslugi__card img {
+  width: 100%;
+  border-radius: 0.625rem;
+}
+.uslugi__card p {
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 150%;
+  color: #1a3a27;
+}
+
+.aboutUs__right {
+  background-image: url(./img/aboutUs2.png);
+}
+
+.domiki {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.domiki__container {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 3.5vh;
+}
+.domiki__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2vw;
+}
+.domiki__top h2 {
+  font-weight: 400;
+  font-size: 2.25rem;
+  line-height: 140%;
+  color: #1a3a27;
+}
+.domiki__cards {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2vh 2%;
+}
+.domiki__card {
+  width: 32%;
+}
+.domiki__card img {
+  width: 100%;
+  border-radius: 0.625rem;
+}
+
+footer {
+  background: #f8f8f8;
+}
+
+@media (max-width: 1280px) {
+  .uslugi__container,
+  .domiki__container {
+    width: 88%;
+  }
+}
+
+@media (max-width: 992px) {
+  .uslugi__card {
+    width: 48%;
+  }
+  .domiki__card {
+    width: 48%;
+  }
+}
+
+@media (max-width: 576px) {
+  .uslugi__container {
+    width: 88%;
+    padding-top: 1rem;
+    gap: 1.5rem;
+  }
+  .uslugi__container h2 {
+    font-size: 1.65rem;
+  }
+  .services__inf__btns {
+    display: block;
+  }
+  .services__inf__btn2,
+  .services__inf__btn3,
+  .services__inf__btn4 {
+    display: none;
+  }
+  .services__inf__btn1 {
+    display: flex;
+    width: 100%;
+    justify-content: flex-start;
+    padding: 0 2rem;
+    background: #3b9254;
+    background-image: url(./img/arrow-down.png);
+    background-repeat: no-repeat;
+    background-position: right 2rem center;
+    background-size: 1.5rem 1.5rem;
+    font-size: 0.875rem;
+    color: #fff;
+  }
+  .services__inf__btn1 img {
+    display: none;
+  }
+  .uslugi__cards {
+    gap: 1.5rem;
+  }
+  .uslugi__card {
+    width: 100%;
+  }
+  .uslugi__card img {
+    height: 12.5rem;
+    object-fit: cover;
+  }
+  .aboutUs__right {
+    min-height: 12.5rem;
+  }
+  .domiki__container {
+    width: 88%;
+    gap: 2.5vh;
+  }
+  .domiki__top h2 {
+    font-size: 1.65rem;
+  }
+  .domiki__cards {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 4vw;
+  }
+  .domiki__card {
+    width: 96.5%;
+    flex: 0 0 auto;
+  }
+  .domiki__card img {
+    height: 12.5rem;
+    object-fit: cover;
+  }
+}
