@@ -1,0 +1,84 @@
+.nomera {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.nomera__container {
+  width: 80%;
+  height: 90%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.nomernav {
+  display: flex;
+  gap: 10px;
+}
+
+.nomernav p {
+  color: #a9adaa;
+}
+
+.nomernav__glav {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 160%;
+  color: #425649;
+}
+.nomernav__nomera {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 160%;
+  color: #a9adaa;
+}
+
+.nomera__h2 {
+  font-weight: 400;
+  font-size: 36px;
+  line-height: 140%;
+  color: #1a3a27;
+}
+.nomera__slaider {
+  width: 100%;
+  height: 65%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url(./img/bgnomera.png);
+  border-radius: 10px;
+}
+.nomera__slaider__section {
+  width: 95%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nomera__slaider__btn {
+  border: none;
+  border-radius: 10px;
+  
+  width: 56px;
+  height: 56px;
+  background: #eaf5ed;
+}
+
+.nomera__description {
+  display: flex;
+  gap: 10px;
+  
+}
+.nomera__description p {
+  background: #eaf5ed;
+  padding: 10px 20px;
+  border-radius: 40px;
+}
+
+.nomera__text {
+  width: 80%;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 150%;
+  color: #515753;
+}
